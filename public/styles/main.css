@@ -1,0 +1,185 @@
+/*  the colour scheme is:
+#b6cef6 Gold Front
+#317cb7 Mykonos
+#4e9fe7 Cornflower
+#71ccfb Aquamarine
+#87f3ff Sky Cyan
+#c1fdfd Thin Air
+
+the fonts used are: "Lobster Two" , "Dancing Script" , "Tangerine"
+*/
+
+body{
+    background-color: #317cb7;
+}
+
+/*Header.ejs stylings!*/
+.wrapper{
+    background-color: #317cb7;
+};
+
+.contact-content{
+    background-color: #317cb7;
+}
+/*i dont know how the above style is related to the below one but when removed the styling for the Home and Contact Me btns dissapears.*/
+.nav-link{
+    color: #87f3ff;
+    font-family: "Tangerine";
+    font-size: 2rem;
+}
+
+.fs-4{
+    color: #87f3ff;
+    font-family: "Lobster Two";
+}
+
+header{
+    background-color: #317cb7;
+}
+
+/*footer.ejs styling*/
+
+.footer-wrapper{
+    font-family: "Tangerine";
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+footer{
+    background-color: #317cb7;
+}
+
+/*index.ejs styling*/
+
+.bannerlogo{
+    padding-top: 100px;
+}
+
+.welcome-text{
+    font-family: "Lobster Two";
+    padding-top: 200px;
+    padding-bottom: 15px;
+    color: #b6cef6;
+}
+
+.paragraphs{
+    padding-top: 100px;
+    padding-bottom: 100px;
+    font-weight: bolder;
+    font-family: "Dancing Script";
+    font-size: 25px;
+}
+
+.btn{
+    font-family: "Dancing Script";
+    display: block; /* Forces each tag to start on a new line */
+    margin-bottom: 10px; /* Optional: Adds vertical space between the tags */
+    font-size: 25px;
+    color: #b6cef6;
+}
+
+.question{
+    color:  #021b2f;
+    padding-bottom: 15px;
+    padding-top: 60px;
+}
+
+.divider{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/*contacts.ejs styling*/
+
+.contact-title{
+    font-size: 45px;
+    color: #021b2f;
+    font-family: "Lobster Two";
+}
+
+.desc{
+    font-family: "Dancing Script";
+    font-size: 30px;
+    color: #b6cef6;
+}
+
+/*ingredients.ejs styling*/
+
+.ingredients-form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.search-btn{
+    font-family: "Lobster Two";
+    background-color: #87f3ff;
+    border-radius: 25px;
+    padding-right: 10px;
+}
+
+.placeholder{
+    font-family: "Lobster Two";
+    background-color: #87f3ff;
+    border-radius: 25px;
+}
+
+.cocktail-card{ /*note, there is also a cocktail card in the letter.ejs, name.ejs and random,ejs this works there too.*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.cocktail-name{ /*this is also in letter.ejs, name.ejs so it also applies there*/
+    font-family: "Dancing Script";
+    color: #021b2f;
+    font-size: 45px;
+    margin-bottom: 20px;
+    
+}
+
+.cocktail-pic{
+    border-radius: 40px;    
+}
+
+.cocktail-id{
+    font-family: "Dancing Script";
+    color: #b6cef6;
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+/*letter.ejs stlyings*/
+
+.letter-form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cocktail-desc{
+    font-family: "Dancing Script";
+    color: #b6cef6;
+    font-size: 24px;
+}
+
+.cocktail-title{
+    font-family: "Dancing Script";
+    color: #021b2f;
+    font-size: 24px;
+}
+
+.randomquest{
+    font-family: "Tangerine";
+    color: #021b2f;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.name-form{
+    display: flex;
+    justify-content: center;
+    align-items: center;   
+}

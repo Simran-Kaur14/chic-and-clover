@@ -1,0 +1,30 @@
+<%- include("partials/header.ejs") %> <!--including the header partial-->
+
+
+<div class="search-results">
+ 
+  <% if (drinks) { %>
+    <% drinks.forEach(cocktail => { %>
+
+      <div class="cocktail-card">
+
+        <h2 class="cocktail-name"> Cocktail Name: <%= cocktail.strDrink %></h2> <!--font is dancing script-->
+        <img class="cocktail-pic" src="<%= cocktail.strDrinkThumb %>" alt="<%= cocktail.strDrink %>" height="500" width="500"/>
+        <h3 class="cocktail-id"> Cocktail ID: <%= cocktail.idDrink %></h3> <!--font is dancing script-->
+
+      </div>
+
+    <% }) %>
+  <% } else { %>
+
+    <form  class="ingredients-form" action="/filter-by-ingredients" method="POST">
+    <input class="placeholder" type="text" name = "ingredient" placeholder="Enter ingredient to search by"> <!--font is lobster two-->
+    <button class="search-btn" type="submit">Search</button> <!--font is lobster two-->
+    </form>
+    
+  <% } %>
+</div>
+
+
+
+<%- include("partials/footer.ejs") %> <!--including the footer partial-->

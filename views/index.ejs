@@ -1,0 +1,45 @@
+<%- include("partials/header.ejs") %> <!--including the header partial-->
+ 
+<body class="wrapper">
+    <div class="header">  
+        <div class="px-4 py-5  text-center">
+
+            <div class="bannerlogo">
+                <img class="d-block mx-auto mb-4" src="/images/bannerlogo.png" alt="the chic and clover title put inside a banner decorated with swirls"> 
+            </div> 
+            
+            <div class="welcome-text">
+                <h1 class="display-5">Welcome to Chic & Clover Recipes...</h1>
+            </div> <!--font is lobster two-->
+
+         <div class="col-lg-6 mx-auto"> <!--font is dancing script-->
+
+            <div class="paragraphs">
+                <p class="">We strive to make you the juciest and flavourful cocktails to spill tea over with your friends.</p> 
+                <p class="">Whether you want an alcoholic or non-alcoholic drink, we have all the poisions you'd want to taste.</p>
+                <p class="">Be careful though, some of these drinks might look hard to make but they aren't. They just have scary names.</p>
+            </div> 
+
+        <div class="divider">
+                <img class="d-block mx-auto mb-4" src="/images/divider.png" alt="divider of a delicate flower and swirls" width="500"> 
+        </div>
+
+
+         <div class="buttons"> 
+               <h2 class="question">What do you want do to first?</h2>
+
+               <div class="choices">
+                    <a class="btn" href="/randomcocktail">Give me a random cocktail to make.</a>  
+                    <a class="btn" href="/search-by-name">I want to search for a specific cocktail.</a>
+                    <a class="btn" href="/search-by-letter">I'd like to search a cocktail by its first letter.</a>  
+                    <a class="btn" href="/filter-by-ingredients">I want to find cocktails by a given ingredient.</a>
+                    <a class="btn" href="/contact">I want to contact the owner of this site.</a> 
+               </div>  
+
+             </div> 
+         </div> 
+         </div>
+     </div> 
+</body>
+
+<%- include("partials/footer.ejs") %> <!--including the footer partial-->

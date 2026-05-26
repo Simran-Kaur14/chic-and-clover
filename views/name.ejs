@@ -1,0 +1,45 @@
+
+<%- include("partials/header.ejs") %> <!--including the header partial-->
+
+<div class="container">
+
+  <div class="search-results">
+    <% if (drinks) { %>
+      <% drinks.forEach(cocktail => { %>
+
+        <div class="cocktail-card">
+          <h2 class="cocktail-name"><%= cocktail.strDrink %></h2>
+          <img class="cocktail-pic" src="<%= cocktail.strDrinkThumb %>" alt="<%= cocktail.strDrink %>" />
+
+          <p class="cocktail-desc"><strong>Category:</strong> <%= cocktail.strCategory %></p>
+          <p class="cocktail-desc"><strong>Type:</strong> <%= cocktail.strAlcoholic %></p>
+          <p class="cocktail-desc"><strong>Glass:</strong> <%= cocktail.strGlass %></p>
+
+          <h3 class="cocktail-title">Ingredients</h3>
+          <ul>
+            <% for (let i = 1; i <= 15; i++) { %>
+              <% if (cocktail[`strIngredient${i}`]) { %>
+                <li class="cocktail-desc">
+                  <%= cocktail[`strMeasure${i}`] || "" %> <%= cocktail[`strIngredient${i}`] %>
+                </li>
+              <% } %>
+            <% } %>
+          </ul>
+
+          <h3 class="cocktail-title">Instructions</h3>
+          <p class="cocktail-desc"><%= cocktail.strInstructions %></p>
+        </div>
+
+      <% }) %>
+    <% } else { %>
+        <form class="name-form" action="/search-by-name" method="POST">
+            <input class="placeholder" type="text" name="name" placeholder="Enter a cocktail name..." />
+            <button class="search-btn" type="submit">Search</button>
+        </form>
+    <% } %>
+  </div>
+</div>
+
+
+
+<%- include("partials/footer.ejs") %> <!--including the footer partial-->

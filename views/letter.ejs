@@ -1,0 +1,33 @@
+<!--this is the filter by ingredient page. It features a form that asks the user which ingredient
+they would like to search by. After entering the ingredient name, the backend uses the data they
+pass in and use it to send the API a request. If the data comes back, then recipes will be displayed.
+-->
+
+<%- include("partials/header.ejs") %> <!--including the header partial-->
+
+<div class="search-results">
+  <% if (drinks) { %>
+    <% drinks.forEach(cocktail => { %>
+
+      <div class="cocktail-card">
+        <h2 class="cocktail-name"><%= cocktail.strDrink %></h2> <!--font is dancing script-->
+        <img class="cocktail-pic" src="<%= cocktail.strDrinkThumb %>" alt="<%= cocktail.strDrink %>" />
+        <p class="cocktail-desc"><strong>Type:</strong> <%= cocktail.strAlcoholic %></p> <!--font is dancing script-->
+        <p class="cocktail-desc"><strong>Glass:</strong> <%= cocktail.strGlass %></p> <!--font is dancing script-->
+        <p class="cocktail-desc"><strong>Instructions:</strong> <%= cocktail.strInstructions %></p> <!--font is dancing script-->
+      </div>
+
+    <% }) %>
+
+
+  <% } else { %>
+    <form class="letter-form" action="/search-by-letter" method="POST">
+    <input class="placeholder" type="text" name = "letter" placeholder="Enter letter to search by" maxlength="1"> <!--font is tangerine-->
+    <button class="search-btn" type="submit">Search</button> <!--font is tangerine-->
+    </form>
+  <% } %>
+
+</div>
+
+
+<%- include("partials/footer.ejs") %> <!--including the footer partial-->

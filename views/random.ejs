@@ -1,0 +1,38 @@
+
+<%- include("partials/header.ejs") %>
+
+<div class="random-recipe">
+  <h1 class="randomquest">Need a random cocktail to spice things up? Below is the recipe:</h1> <!--font is tangerine-->
+
+  <% if (cocktail) { %>
+
+    <div class="cocktail-card">
+      <h2 class="cocktail-name"><%= cocktail.strDrink %></h2> <!--font is tangerine-->
+      <img class="cocktail-pic" src="<%= cocktail.strDrinkThumb %>" alt="<%= cocktail.strDrink %>" />
+
+      <p class="cocktail-desc"><strong>Category:</strong> <%= cocktail.strCategory %></p> <!--font is tangerine-->
+      <p class="cocktail-desc"><strong>Type:</strong> <%= cocktail.strAlcoholic %></p> <!--font is tangerine-->
+      <p class="cocktail-desc"><strong>Glass:</strong> <%= cocktail.strGlass %></p> <!--font is tangerine-->
+
+      <h3 class="cocktail-title">Ingredients</h3> <!--font is tangerine-->
+      <ul>
+        <% for (let i = 1; i <= 15; i++) { %>
+          <% if (cocktail[`strIngredient${i}`]) { %>
+            <li class="cocktail-desc">
+              <%= cocktail[`strMeasure${i}`] || "" %> <%= cocktail[`strIngredient${i}`] %>
+            </li>
+          <% } %>
+        <% } %>
+      </ul>
+
+      <h3 class="cocktail-title">Instructions</h3> <!--font is tangerine-->
+      <p class="cocktail-desc"><%= cocktail.strInstructions %></p> <!--font is tangerine-->
+    </div>
+
+  <% } else { %>
+    <h2>Nothing to show — wrong place maybe?</h2> <!--font is tangerine-->
+  <% } %>
+
+</div>
+
+<%- include("partials/footer.ejs") %>
